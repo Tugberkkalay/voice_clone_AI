@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+data/raw/
+data/interim/
+data/metadata/metadata.csv
+models/
+logs/
+.idea/
+.DS_Store

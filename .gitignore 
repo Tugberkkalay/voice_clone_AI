@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Data
+data/raw/
+data/interim/
+data/metadata/metadata.csv
+
+# Models & logs
+models/
+logs/
+
+# IDE
+.idea/
+.DS_Store
